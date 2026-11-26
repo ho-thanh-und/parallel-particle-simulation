@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nus-cs3210-2610"
+assignment: "assignment-1"
+owner:
+  username: "ho-thanh-und"
+  id: 144622057
+  accepted_at: "2026-09-04T09:11:19Z"
+source:
+  owner: "nus-cs3210-students"
+  owner_id: 227095788
+  repo: "nus-cs3210-2610-a1-template"
+  branch: "main"
